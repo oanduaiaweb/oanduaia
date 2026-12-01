@@ -5718,7 +5718,7 @@ body .avail-panel .btn-dark.avail-cta { white-space: normal; line-height: 1.4; }
 .terms-h { font-size: 1.35rem; font-weight: 400; margin: 2.2rem 0 0.8rem; }
 .terms-list { margin: 0; padding-left: 1.2rem; line-height: 1.7; }
 .terms-list li { margin-bottom: 0.6rem; overflow-wrap: anywhere; }
-.terms-updated { margin-top: 3rem; font-size: 0.85rem; opacity: 0.7; }
+.terms-updated { margin-top: 3rem; font-size: 0.85rem; color: var(--label-ink); }
 
 /*
  * One button colour across the site, taken from the floating "Book now" (.sticky-book):
