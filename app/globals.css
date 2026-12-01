@@ -5477,6 +5477,28 @@ body .avail-panel .btn-dark.avail-cta { font-family: var(--font-cormorant), Geor
   align-items: center;
   isolation: isolate;
 }
+/*
+ * Soft top and bottom edges, like every other seam on the page: the night-blue band fades out
+ * of and back into the olive green of the hero above and the house band below, instead of
+ * meeting them on a hard line. rgb(57,65,45) is that green, sampled at both seams.
+ */
+.wcool::before,
+.wcool::after {
+  content: '';
+  position: absolute;
+  left: 0; right: 0;
+  height: clamp(70px, 12vh, 140px);
+  z-index: -1;
+  pointer-events: none;
+}
+.wcool::before {
+  top: 0;
+  background: linear-gradient(to bottom, rgb(57,65,45) 0%, rgba(57,65,45,0.55) 35%, rgba(57,65,45,0.18) 70%, rgba(57,65,45,0) 100%);
+}
+.wcool::after {
+  bottom: 0;
+  background: linear-gradient(to top, rgb(57,65,45) 0%, rgba(57,65,45,0.55) 35%, rgba(57,65,45,0.18) 70%, rgba(57,65,45,0) 100%);
+}
 .wcool-photo {
   position: absolute;
   inset: 0 0 0 auto;
