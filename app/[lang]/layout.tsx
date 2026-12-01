@@ -20,6 +20,14 @@ const cormorant = Cormorant_Garamond({
   style: ['normal', 'italic'],
   variable: '--font-cormorant',
   display: 'swap',
+  /*
+   * Not preloaded (27 Nov). Six preloaded font files (~190 KB) were downloading in
+   * parallel with the hero photograph, and on a throttled phone the photograph (the LCP)
+   * finished last at 6.7 s. Discovered from the stylesheet instead, they start a moment
+   * later and the photograph gets the line to itself first. next/font's size-adjusted
+   * fallback keeps the swap from moving the layout.
+   */
+  preload: false,
 })
 
 const jost = Jost({
